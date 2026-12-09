@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+requests
+pyotp
+matplotlib
+beautifulsoup4
+lxml
+yfinance   # global sector benchmark ETFs (Dhan has no non-Indian instruments) -- see fetch_global_sector_etfs.py

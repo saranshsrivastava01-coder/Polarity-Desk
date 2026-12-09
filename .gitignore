@@ -1,0 +1,16 @@
+# secrets -- never commit
+.env
+access_token.json
+
+# local Python environment (machine-specific)
+StockScreen/
+__pycache__/
+*.pyc
+
+# regenerable per-symbol price cache (rebuilt by every screener run)
+outputs/cache/
+outputs/sector_idx/
+outputs/global_sector_idx/
+
+# macOS
+.DS_Store

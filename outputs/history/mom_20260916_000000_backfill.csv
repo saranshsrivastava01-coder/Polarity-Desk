@@ -1,0 +1,4 @@
+symbol,strategy,rsi_d,rsi_w,rsi_m,close,ema20,wk_chg
+ACMESOLAR,AGFS,61.8,68.6,68.1,418.0,401.28,0.039
+PFOCUS,AGFS,64.5,63.9,67.6,320.45,302.77,0.0309
+ABDL,AGFS,62.5,61.4,63.2,647.55,616.79,0.0238

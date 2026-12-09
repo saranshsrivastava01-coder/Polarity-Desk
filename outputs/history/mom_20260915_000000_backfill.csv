@@ -1,0 +1,4 @@
+symbol,strategy,rsi_d,rsi_w,rsi_m,close,ema20,wk_chg
+ACMESOLAR,AGFS,63.4,69.0,68.4,420.4,399.52,0.045
+EMCURE,AGFS,66.7,67.1,67.7,1993.0,1916.54,0.0071
+PFOCUS,AGFS,63.9,63.6,67.4,319.0,300.91,0.0262

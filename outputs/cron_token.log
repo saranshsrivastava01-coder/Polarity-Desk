@@ -1,0 +1,4 @@
+Attempt 1/4: no token from Dhan: {'message': 'Token can be generated once every 2 minutes.', 'status': 'error'}
+Token saved to /Users/saransh/Documents/applications/PolarityDesk/access_token.json, valid until 2026-12-09T17:39:24.734
+Attempt 1/4: no token from Dhan: {'message': 'Invalid TOTP', 'status': 'error'}
+Token saved to /Users/saransh/Documents/applications/PolarityDesk/access_token.json, valid until 2026-12-10T08:04:33.116

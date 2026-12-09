@@ -1,0 +1,71 @@
+  market caps: 1/500
+  market caps: 51/500
+  market caps: 101/500
+  market caps: 151/500
+  market caps: 201/500
+  market caps: 251/500
+  market caps: 301/500
+  market caps: 351/500
+  market caps: 401/500
+  market caps: 451/500
+Flows: FPI 6 day(s) to 2026-12-08, DII 1 day(s) to 2026-12-08; deals 159 on 2026-12-07 (159 new)
+WARNING: couldn't fetch sector index security_id=29 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=30 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=31 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=34 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=447 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=46 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=466 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+Scanning 500 symbols...
+Wrote 1637 flip signals to /Users/saransh/Documents/applications/PolarityDesk/outputs/sr_flips_20261208_1809.csv
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/scan_20261207_180919_live.csv
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/mom_20261207_180919_live.csv  (0 GFS, 52 AGFS)
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/poshm_20261207_180919_live.csv  (26 large, 2 mid, 0 small)
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/poshmdaily_20261207_180919_live.csv  (53 large, 9 mid, 0 small)
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/weeklyrsisma_20261207_180919_live.csv  (113 matches)
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/cip.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/mom.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/poshm.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/poshmdaily.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/weeklyrsisma.csv
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/fund_20261207_181435_live.csv  (114/115 scored)
+Report written to /Users/saransh/Documents/applications/PolarityDesk/outputs/report_20261208_1809
+/Users/saransh/Documents/applications/PolarityDesk/dhan_helper.py:208: DtypeWarning: Columns (14: SEM_SERIES, 15: SM_SYMBOL_NAME) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(StringIO(resp.text))
+Matplotlib is building the font cache; this may take a moment.
+/Users/saransh/Documents/applications/PolarityDesk/dhan_helper.py:208: DtypeWarning: Columns (14: SEM_SERIES, 15: SM_SYMBOL_NAME) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(StringIO(resp.text))
+  market caps: 1/500
+  market caps: 51/500
+  market caps: 101/500
+  market caps: 151/500
+  market caps: 201/500
+  market caps: 251/500
+  market caps: 301/500
+  market caps: 351/500
+  market caps: 401/500
+  market caps: 451/500
+Flows: FPI 6 day(s) to 2026-12-08, DII 1 day(s) to 2026-12-08; deals 168 on 2026-12-08 (168 new)
+WARNING: couldn't fetch sector index security_id=29 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=30 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=31 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=34 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+WARNING: couldn't fetch sector index security_id=46 (429 Client Error:  for url: https://api.dhan.co/v2/charts/historical); sectors benchmarked to it fall back to their last cached value, if any.
+Scanning 500 symbols...
+Wrote 1661 flip signals to /Users/saransh/Documents/applications/PolarityDesk/outputs/sr_flips_20261209_0838.csv
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/scan_20261208_083850_live.csv
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/mom_20261208_083850_live.csv  (0 GFS, 57 AGFS)
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/poshm_20261208_083850_live.csv  (26 large, 2 mid, 0 small)
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/poshmdaily_20261208_083850_live.csv  (49 large, 9 mid, 0 small)
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/weeklyrsisma_20261208_083850_live.csv  (112 matches)
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/cip.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/mom.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/poshm.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/poshmdaily.csv
+Tracking: /Users/saransh/Documents/applications/PolarityDesk/outputs/tracking/weeklyrsisma.csv
+History: /Users/saransh/Documents/applications/PolarityDesk/outputs/history/fund_20261208_084416_live.csv  (111/113 scored)
+Report written to /Users/saransh/Documents/applications/PolarityDesk/outputs/report_20261209_0838
+/Users/saransh/Documents/applications/PolarityDesk/dhan_helper.py:208: DtypeWarning: Columns (14: SEM_SERIES, 15: SM_SYMBOL_NAME) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(StringIO(resp.text))
+/Users/saransh/Documents/applications/PolarityDesk/dhan_helper.py:208: DtypeWarning: Columns (14: SEM_SERIES, 15: SM_SYMBOL_NAME) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(StringIO(resp.text))

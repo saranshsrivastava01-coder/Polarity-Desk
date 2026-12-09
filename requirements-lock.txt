@@ -1,0 +1,8 @@
+beautifulsoup4==4.15.0
+lxml==6.1.3
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.6
+PyOTP==2.10.0
+requests==2.34.2
+yfinance==1.7.0
