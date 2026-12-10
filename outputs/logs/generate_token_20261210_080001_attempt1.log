@@ -1,0 +1,9 @@
+2026-12-10 08:00:01 INFO    polarity: RUN START script=generate_token run_id=20261210_080001_attempt1 python=3.13.3 log=/Users/saransh/Documents/applications/PolarityDesk/outputs/logs/generate_token_20261210_080001_attempt1.log
+2026-12-10 08:00:01 INFO    polarity.dhan: network check ok (1.1.1.1:443, attempt 1)
+2026-12-10 08:00:01 INFO    polarity.token: token attempt 1/4: requesting access token from Dhan
+2026-12-10 08:00:12 WARNING polarity.token: token attempt 1/4: no token from Dhan: {'message': 'Invalid TOTP', 'status': 'error'}
+2026-12-10 08:00:12 INFO    polarity.token: retrying in 180s
+2026-12-10 08:03:12 INFO    polarity.token: token attempt 2/4: requesting access token from Dhan
+2026-12-10 08:03:12 INFO    polarity.token: token attempt 2/4: HTTP 200 in 0.22s, token received
+2026-12-10 08:03:12 INFO    polarity.token: Token saved to /Users/saransh/Documents/applications/PolarityDesk/access_token.json, valid until 2026-12-11T08:03:12.443
+2026-12-10 08:03:12 INFO    polarity: RUN END script=generate_token run_id=20261210_080001_attempt1 status=OK duration=190.6s

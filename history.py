@@ -74,6 +74,7 @@ def load_scans(prefix: str = "scan") -> list:
     for d in sorted(best):
         _, p, src, hms = best[d]
         out.append({"asof": dt.datetime.strptime(d, "%Y%m%d").date(), "source": src, "file": p,
-                    "time": f"{hms[:2]}:{hms[2:4]}:{hms[4:6]}",   # when the scan was saved (run time, HH:MM:SS)
+                    # when the scan was saved: the file's mtime (the run's completion), e.g. "09 Dec 2026 17:59:41"
+                    "time": dt.datetime.fromtimestamp(best[d][0][1]).strftime("%d %b %Y %H:%M:%S"),
                     "df": pd.read_csv(p)})
     return out

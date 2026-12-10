@@ -1,0 +1,12 @@
+2026-12-10 08:00:01 INFO    polarity: RUN START script=cron_runner run_id=20261210_080001 python=3.13.3 log=/Users/saransh/Documents/applications/PolarityDesk/outputs/logs/cron_runner_20261210_080001.log
+2026-12-10 08:00:01 INFO    polarity.cron: Starting 8:00 AM run.
+2026-12-10 08:00:01 INFO    polarity.cron: chain attempt 1 (run_id 20261210_080001_attempt1)
+2026-12-10 08:00:01 INFO    polarity.cron: step start: generate_token.py
+2026-12-10 08:03:12 INFO    polarity.cron: step done: generate_token.py returncode=0 in 191.5s (output appended to cron_token.log)
+2026-12-10 08:03:12 INFO    polarity.cron: step start: run_screener.py
+2026-12-10 08:43:37 INFO    polarity.cron: step done: run_screener.py returncode=0 in 2424.8s (output appended to cron_screener.log)
+2026-12-10 08:43:37 INFO    polarity.cron: run_screener.py finished: 0 per-symbol errors.
+2026-12-10 08:43:37 INFO    polarity.cron: step start: build_portal.py
+2026-12-10 08:44:53 INFO    polarity.cron: step done: build_portal.py returncode=0 in 75.8s (output appended to build_portal.log)
+2026-12-10 08:44:53 INFO    polarity.cron: 8:00 AM run looks clean (0 symbol errors, threshold 10). Done.
+2026-12-10 08:44:53 INFO    polarity: RUN END script=cron_runner run_id=20261210_080001_attempt1 status=OK duration=2692.1s
